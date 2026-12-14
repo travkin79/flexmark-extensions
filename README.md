@@ -53,6 +53,10 @@ What follows for an application embedding the extension:
   their own.
 * The EPL edition renders no Ditaa, JCCKit or Sudoku diagrams and writes no WebP images.
 
+## Changelog
+
+The changes of every version are listed in the [changelog](CHANGELOG.md).
+
 ## Licence
 
 The extensions are available under the [BSD 3-Clause License](LICENSE) (`BSD-3-Clause`).
