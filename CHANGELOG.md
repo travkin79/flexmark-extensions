@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
 ### Added
 
 - flexmark-ext-sourcetracking: a new extension adding the attributes `source-offset` and `source-length` to rendered
@@ -80,6 +82,7 @@ flexmark-java small, and to keep the extensions built by and for Advantest apart
   `1.2026.3` writes a processing instruction `<?plantuml …?>` ahead of it, see
   [plantuml/plantuml#2583](https://github.com/plantuml/plantuml/issues/2583).
 
-[Unreleased]: https://github.com/advantest/flexmark-extensions/compare/1.0.1-20260811-1540...HEAD
+[Unreleased]: https://github.com/advantest/flexmark-extensions/compare/1.1.0-20261215-1041...HEAD
+[1.1.0]: https://github.com/advantest/flexmark-extensions/compare/1.0.1-20260811-1540...1.1.0-20261215-1041
 [1.0.1]: https://github.com/advantest/flexmark-extensions/compare/1.0.0-20260521-0957...1.0.1-20260811-1540
 [1.0.0]: https://github.com/advantest/flexmark-extensions/tree/1.0.0-20260521-0957
